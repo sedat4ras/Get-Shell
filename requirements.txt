@@ -1,0 +1,6 @@
+# All dependencies are OPTIONAL. Get-Shell falls back gracefully when
+# any of these is missing. Install only what you need.
+
+colorama>=0.4    # Coloured terminal output (auto-disabled if absent)
+pyperclip>=1.8   # `--copy` flag (auto-disabled if absent)
+psutil>=5.9      # `-i <iface>` interface lookup (required only for that flag)
