@@ -34,7 +34,7 @@ BANNER = r"""
       The Ultimate CTF Reverse Shell Framework
 """
 
-FOOTER = "  Want to add a payload? Drop a .py in payloads/<os>/ — see CONTRIBUTING.md\n"
+FOOTER = "  Want to add a payload? Drop a .py in payloads/<os>/ -> see CONTRIBUTING.md\n"
 
 
 def banner():
