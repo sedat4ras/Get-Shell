@@ -218,7 +218,7 @@ Lists all local network interfaces and their IPv4 addresses. Use this to find th
 | `python_pty` | Linux | terminal | Python3 with PTY spawn — interactive immediately |
 | `powershell_obfuscated` | Windows | terminal | PowerShell TCP with randomized variable names |
 
-> **Adding your own?** → See [CONTRIBUTING.md](CONTRIBUTING.md)
+> **Adding your own?** See [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ---
 
@@ -237,7 +237,7 @@ python getshell.py list
 python getshell.py gen my_shell --lport 4444
 ```
 
-Full documentation → [CONTRIBUTING.md](CONTRIBUTING.md)
+Full documentation is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
@@ -290,7 +290,7 @@ Get-Shell/
 
 ## Contributing
 
-Contributions are welcome — new payload templates especially!
+Contributions are welcome, especially new payload templates.
 
 - Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR
 - Use the boilerplate at [`payloads/sample_payload.py.example`](payloads/sample_payload.py.example)
@@ -301,7 +301,7 @@ Contributions are welcome — new payload templates especially!
 
 ## License
 
-MIT — use it, break things (ethically), share improvements.
+MIT. Use it, break things (ethically), share improvements.
 
 > **Disclaimer:** This tool is intended for authorized penetration testing, CTF competitions, and security research. Unauthorized use against systems you do not own or have explicit permission to test is illegal.
 
